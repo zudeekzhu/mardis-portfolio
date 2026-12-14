@@ -1,0 +1,774 @@
+/* ==========================================================================
+   Mardis Business Solutions — Page-Specific Editorial Layouts
+   Each page preserves its own reference composition & colour identity
+   ========================================================================== */
+
+/* Shared Subpage Hero Shell */
+.sub-hero {
+  padding-top: calc(var(--nav-h) + clamp(36px, 5vw, 68px));
+  padding-bottom: clamp(56px, 7vw, 96px);
+  overflow: hidden;
+}
+
+.sub-hero-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.15fr;
+  gap: clamp(32px, 4.5vw, 64px);
+  align-items: center;
+}
+
+.sub-hero h1 {
+  font-size: clamp(42px, 5.4vw, 76px);
+  line-height: 1.03;
+  max-width: 14ch;
+  text-wrap: balance;
+}
+
+.sub-hero .lead {
+  max-width: 44ch;
+  margin-top: 22px;
+}
+
+.sub-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+/* Circular Play / Anchor Trigger (Matches About & Services references) */
+.play-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+  padding: 4px 8px 4px 0;
+  min-height: 44px;
+  transition: color var(--dur-fast) ease;
+}
+
+.play-trigger:hover {
+  color: var(--acc-text);
+}
+
+.play-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--acc);
+  color: var(--acc-ink);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  transition: transform var(--dur-med) var(--ease-out), background var(--dur-fast) ease;
+}
+
+.play-trigger:hover .play-circle {
+  transform: scale(1.06);
+  background: var(--ink);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   PAGE 02 — ABOUT US (Reference: Mardis_ More Than a Business.png)
+   ========================================================================== */
+.about-hero-media {
+  position: relative;
+  padding: 18px 18px 0 18px;
+}
+
+.about-hero-media .fr {
+  aspect-ratio: 16 / 10.5;
+  border-radius: 4px;
+  box-shadow: var(--shadow-md);
+  z-index: 2;
+}
+
+.about-block-tl {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  width: 34px;
+  height: 76px;
+  background: var(--acc);
+  z-index: 1;
+}
+
+.about-block-tr {
+  position: absolute;
+  top: 0;
+  right: 48px;
+  width: 170px;
+  height: 22px;
+  background: var(--acc);
+  opacity: 0.92;
+  z-index: 1;
+}
+
+.about-block-br {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 44px;
+  height: 48%;
+  background: var(--acc);
+  z-index: 3;
+}
+
+/* About Story 3-Column Band */
+.about-story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 0.72fr;
+  gap: clamp(28px, 3.6vw, 48px);
+  align-items: center;
+}
+
+.about-story-photo {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--r-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.about-story-copy h2 {
+  font-size: clamp(32px, 3.8vw, 52px);
+  max-width: 14ch;
+  margin-bottom: 18px;
+}
+
+.about-story-copy p {
+  color: var(--mut);
+  font-size: 16px;
+  max-width: 46ch;
+}
+
+.about-pillars {
+  border-left: 1px solid var(--line);
+  padding-left: clamp(20px, 2.5vw, 34px);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.about-pillar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.about-pillar-item .ic {
+  color: var(--ink);
+  width: 24px;
+  height: 24px;
+}
+
+.about-pillar-item strong {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+/* About Philosophy Split */
+.about-phil-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.15fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.about-phil-copy h2 {
+  font-size: clamp(32px, 3.8vw, 50px);
+  max-width: 15ch;
+}
+
+.about-phil-copy p {
+  color: var(--mut);
+  margin-top: 18px;
+  max-width: 44ch;
+}
+
+.about-phil-copy .btn {
+  margin-top: 26px;
+}
+
+.about-phil-media {
+  position: relative;
+}
+
+.about-phil-media .fr {
+  aspect-ratio: 16 / 9.5;
+  border-radius: 160px 8px 8px 8px;
+  box-shadow: var(--shadow-md);
+}
+
+.about-phil-arc {
+  position: absolute;
+  right: 12%;
+  bottom: -24px;
+  width: 110px;
+  height: 55px;
+  border-radius: 110px 110px 0 0;
+  background: var(--acc);
+  z-index: 3;
+}
+
+/* About Values Row (Left Intro + 4 Icons) */
+.about-values-band {
+  background: var(--pa);
+  border-block: 1px solid var(--line);
+  padding-block: clamp(52px, 6vw, 84px);
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: 1.05fr repeat(4, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.about-values-intro h2 {
+  font-size: clamp(30px, 3.2vw, 44px);
+  margin-bottom: 10px;
+}
+
+.about-values-intro p {
+  font-size: 14.5px;
+  color: var(--mut);
+  max-width: 26ch;
+}
+
+.about-val-item {
+  text-align: center;
+  padding: 20px 14px;
+  border-left: 1px solid var(--line);
+}
+
+.about-val-item svg {
+  width: 32px;
+  height: 32px;
+  stroke: var(--ink);
+  fill: none;
+  stroke-width: 1.5;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.about-val-item strong {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+/* About People Split */
+.about-team-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.about-team-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(32px, 5vw, 68px);
+  align-items: center;
+}
+
+.about-team-photo {
+  aspect-ratio: 16 / 9.5;
+  border-radius: var(--r-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.about-team-copy h2 {
+  font-size: clamp(32px, 3.8vw, 50px);
+  max-width: 14ch;
+}
+
+.about-team-copy p {
+  color: var(--mut);
+  margin-top: 16px;
+  max-width: 42ch;
+}
+
+.about-team-copy .btn {
+  margin-top: 26px;
+}
+
+.about-team-arc {
+  position: absolute;
+  right: -60px;
+  bottom: -60px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: var(--acc);
+  pointer-events: none;
+}
+
+/* About Dark Espresso CTA Strip */
+.dark-cta-strip {
+  background: var(--ink);
+  color: #ffffff;
+  padding: clamp(44px, 5vw, 64px) var(--gutter);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark-cta-in {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.dark-cta-in h2 {
+  color: #ffffff;
+  font-size: clamp(30px, 3.8vw, 48px);
+  max-width: 22ch;
+}
+
+.dark-cta-in h2 em {
+  color: var(--dark-em);
+}
+
+.dark-cta-in p {
+  color: var(--dark-text);
+  margin-top: 6px;
+  font-size: 15.5px;
+}
+
+/* ==========================================================================
+   PAGE 03 — SERVICES (Reference: Gemini_Generated_Image_aen4pdaen4pdaen4.png)
+   Yellow Accent #dba328 isolated via body.theme-services
+   ========================================================================== */
+.svc-hero-media {
+  position: relative;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  aspect-ratio: 16 / 10.5;
+  box-shadow: var(--shadow-md);
+}
+
+.svc-hero-arc {
+  position: absolute;
+  top: -18%;
+  right: -12%;
+  width: 54%;
+  height: 136%;
+  border-radius: 50%;
+  background: rgba(219, 163, 40, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 16%;
+  padding-right: 18%;
+  z-index: 2;
+}
+
+.svc-hero-arc-text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(22px, 2.3vw, 32px);
+  line-height: 1.2;
+  color: #2a1c14;
+  text-align: right;
+  width: 100%;
+}
+
+/* Ecosystem Section (Left Intro + Right Interactive 5-Pillar Hub Diagram) */
+.svc-eco-grid {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: clamp(32px, 4vw, 56px);
+  align-items: center;
+}
+
+.svc-eco-copy h2 {
+  font-size: clamp(34px, 4vw, 54px);
+  max-width: 12ch;
+}
+
+.svc-eco-copy p {
+  color: var(--mut);
+  margin-top: 18px;
+  max-width: 34ch;
+}
+
+.svc-eco-copy .btn {
+  margin-top: 26px;
+}
+
+/* Interactive Hub & Spoke Diagram */
+.eco-diagram {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  aspect-ratio: 700 / 430;
+  margin-inline: auto;
+}
+
+.eco-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.eco-hub {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  width: 158px;
+  height: 158px;
+  border-radius: 50%;
+  background: var(--acc);
+  color: var(--acc-ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px;
+  box-shadow: 0 14px 36px rgba(219, 163, 40, 0.34);
+  z-index: 3;
+}
+
+.eco-hub b {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: 23px;
+  letter-spacing: 0.1em;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.eco-hub span {
+  font-size: 12.5px;
+  line-height: 1.3;
+  font-weight: 500;
+}
+
+.eco-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  padding: 11px 18px;
+  border-radius: var(--r-pill);
+  background: var(--pa);
+  border: 1px solid rgba(219, 163, 40, 0.55);
+  box-shadow: var(--shadow-sm);
+  color: var(--ink);
+  min-width: 196px;
+  z-index: 4;
+  transition: transform var(--dur-med) var(--ease-out),
+    border-color var(--dur-fast) ease,
+    box-shadow var(--dur-fast) ease,
+    background var(--dur-fast) ease;
+}
+
+.eco-node:hover,
+.eco-node:focus-visible {
+  transform: translate(-50%, -54%);
+  border-color: var(--ink);
+  background: #ffffff;
+  box-shadow: var(--shadow-md);
+}
+
+.eco-node .ic {
+  width: 22px;
+  height: 22px;
+  color: var(--ink);
+}
+
+.eco-node strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.eco-node small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--mut);
+  margin-top: 2px;
+}
+
+/* 5 Node Positions matching reference pentagon orbit */
+.eco-n1 { left: 50%; top: 10%; }
+.eco-n2 { left: 16%; top: 41%; }
+.eco-n3 { left: 84%; top: 41%; }
+.eco-n4 { left: 26%; top: 86%; }
+.eco-n5 { left: 74%; top: 86%; }
+
+/* 5 Vertical Service Cards (Matches Reference) */
+.svc-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.svc-card {
+  background: var(--pa);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--dur-med) var(--ease-out),
+    box-shadow var(--dur-med) ease,
+    border-color var(--dur-fast) ease;
+}
+
+.svc-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--acc);
+}
+
+.svc-card .fr {
+  aspect-ratio: 700 / 452;
+}
+
+.svc-card img {
+  transition: transform 0.8s var(--ease-out);
+}
+
+.svc-card:hover img {
+  transform: scale(1.06);
+}
+
+.svc-card-body {
+  padding: 20px 18px 22px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.svc-card-num {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--acc-text);
+  margin-bottom: 8px;
+}
+
+.svc-card h3 {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.svc-card p {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--mut);
+  flex: 1;
+}
+
+.svc-card-link {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: color var(--dur-fast) ease;
+}
+
+.svc-card:hover .svc-card-link {
+  color: var(--acc-text);
+}
+
+.svc-card:hover .svc-card-link .ic {
+  transform: translateX(4px);
+}
+
+.svc-card-link .ic {
+  transition: transform var(--dur-med) var(--ease-out);
+  color: var(--acc-text);
+}
+
+/* Services Closing CTA Band (Chess Photo + Yellow Arc + Copy) */
+.svc-cta-band {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(64px, 8vw, 110px);
+}
+
+.svc-cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 5vw, 72px);
+  align-items: center;
+}
+
+.svc-cta-media {
+  position: relative;
+}
+
+.svc-cta-media .fr {
+  aspect-ratio: 1100 / 780;
+  border-radius: var(--r-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.svc-cta-arc {
+  position: absolute;
+  top: -18px;
+  right: -18px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: var(--acc);
+  z-index: -1;
+}
+
+.svc-cta-copy h2 {
+  font-size: clamp(34px, 4.2vw, 56px);
+  max-width: 13ch;
+}
+
+.svc-cta-copy p {
+  color: var(--mut);
+  margin-top: 16px;
+  max-width: 42ch;
+}
+
+.svc-cta-copy .btn {
+  margin-top: 28px;
+}
+
+/* ==========================================================================
+   Responsive Adaptations (1280px, 1024px, 768px, 390px, 320px)
+   ========================================================================== */
+@media (max-width: 1140px) {
+  .svc-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .svc-eco-grid {
+    grid-template-columns: 1fr;
+  }
+  .svc-eco-copy p {
+    max-width: 52ch;
+  }
+}
+
+@media (max-width: 960px) {
+  .sub-hero-grid,
+  .about-story-grid,
+  .about-phil-grid,
+  .about-team-grid,
+  .svc-cta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-pillars {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding-left: 0;
+    padding-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .about-values-intro {
+    grid-column: 1 / -1;
+    margin-bottom: 12px;
+  }
+  .about-val-item {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    text-align: left;
+    padding: 18px 0;
+  }
+  .about-val-item svg {
+    margin: 0 0 10px;
+  }
+}
+
+@media (max-width: 720px) {
+  .svc-cards-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Adapt hub-and-spoke diagram cleanly for mobile screens */
+  .eco-diagram {
+    aspect-ratio: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .eco-svg {
+    display: none;
+  }
+  .eco-hub {
+    position: static;
+    transform: none;
+    width: 100%;
+    height: auto;
+    border-radius: var(--r-md);
+    padding: 20px;
+    margin-bottom: 6px;
+  }
+  .eco-node {
+    position: static;
+    transform: none;
+    width: 100%;
+    min-width: 0;
+  }
+  .eco-node:hover,
+  .eco-node:focus-visible {
+    transform: translateY(-2px);
+  }
+
+  .about-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .svc-hero-arc {
+    width: 62%;
+    padding-left: 14%;
+    padding-right: 12%;
+  }
+  .svc-hero-arc-text {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 480px) {
+  .svc-cards-grid,
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-block-tl,
+  .about-block-tr,
+  .about-block-br,
+  .about-team-arc,
+  .svc-cta-arc {
+    display: none;
+  }
+  .about-hero-media {
+    padding: 0;
+  }
+}

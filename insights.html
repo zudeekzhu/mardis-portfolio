@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Blog &amp; Insights | Mardis Business Solutions</title>
+  <meta name="description" content="Editorial perspectives from Mardis Business Solutions on revenue operations, speed-to-lead, web conversion, growth systems and brand clarity.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/pages-batch3.css">
+</head>
+<body class="theme-insights" data-page="insights">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="prog" aria-hidden="true"></div>
+  <div id="cur" aria-hidden="true"></div>
+
+  <!-- Shared Header -->
+  <header class="site-header" id="nav">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand-mark" href="index.html">MARDIS</a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-nav-page="home">Home</a></li>
+        <li><a href="about.html" data-nav-page="about">About</a></li>
+        <li><a href="services.html" class="nav-services-top" data-nav-page="services">Services</a></li>
+        <li><a href="case-studies.html" data-nav-page="case-studies">Work</a></li>
+        <li><a href="insights.html" data-nav-page="insights">Insights</a></li>
+        <li><a href="contact.html" data-nav-page="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn nav-cta mag" href="contact.html">Let's Talk <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuDrawer" aria-label="Open full site menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="menu-toggle-label">Menu</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Shared 14-Page Hamburger Drawer -->
+  <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+  <aside class="menu-drawer" id="menuDrawer" role="dialog" aria-modal="true" aria-label="Site navigation" aria-hidden="true">
+    <div class="menu-head">
+      <span class="menu-head-label">Mardis · All 14 Pages</span>
+      <button class="menu-close" id="menuClose" type="button" aria-label="Close navigation menu">Close <svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="menu-body">
+      <div>
+        <div class="menu-group-title">Company &amp; Resources</div>
+        <ul class="menu-list">
+          <li><a class="menu-link" href="index.html" data-nav-page="home"><span class="menu-link-main"><span class="menu-num">01</span>Home</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="about.html" data-nav-page="about"><span class="menu-link-main"><span class="menu-num">02</span>About Us</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="case-studies.html" data-nav-page="case-studies"><span class="menu-link-main"><span class="menu-num">09</span>Case Studies</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="insights.html" data-nav-page="insights"><span class="menu-link-main"><span class="menu-num">10</span>Blog / Insights</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="faq.html" data-nav-page="faq"><span class="menu-link-main"><span class="menu-num">11</span>FAQ</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="careers.html" data-nav-page="careers"><span class="menu-link-main"><span class="menu-num">12</span>Careers</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="contact.html" data-nav-page="contact"><span class="menu-link-main"><span class="menu-num">13</span>Contact</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="privacy-policy.html" data-nav-page="privacy-policy"><span class="menu-link-main"><span class="menu-num">14</span>Privacy Policy</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="menu-group-title">Services Ecosystem</div>
+        <div class="menu-services-box">
+          <div class="menu-services-overview">
+            <a href="services.html" data-nav-page="services"><span class="menu-num">03</span> Services Overview</a>
+            <button class="menu-subtoggle" id="menuServicesToggle" type="button" aria-expanded="true" aria-controls="menuServicesList" aria-label="Toggle five service pillars"><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          </div>
+          <ul class="menu-sublist" id="menuServicesList">
+            <li><a class="menu-sublink" href="revenue-operations.html" data-nav-page="revenue-operations"><span><strong>04 · Revenue Operations</strong><small>Plan. Automate. Grow.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="web-development.html" data-nav-page="web-development"><span><strong>05 · Web Development</strong><small>Build. Scale. Perform.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="growth.html" data-nav-page="growth"><span><strong>06 · Growth</strong><small>Acquire. Convert. Retain.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="creative.html" data-nav-page="creative"><span><strong>07 · Creative</strong><small>Design. Inspire. Engage.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="technology.html" data-nav-page="technology"><span><strong>08 · Technology</strong><small>Integrate. Innovate. Optimize.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="menu-foot">
+      <span>Coimbatore, Tamil Nadu, India · You Know The Business. We Know The Chemistry.</span>
+      <a class="btn sm" href="contact.html">Start a Conversation <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- 1. Editorial Hero -->
+    <section class="sub-hero" style="padding-bottom: 44px;">
+      <div class="in">
+        <div class="ey" data-anim>Blog &amp; Insights</div>
+        <h1 style="max-width: 16ch;" data-anim>Thinking Clearly About <em>Connected Growth.</em></h1>
+        <p class="lead" data-anim>Practical essays on revenue operations, digital experiences, acquisition discipline, creative clarity and connected business systems.</p>
+      </div>
+    </section>
+
+    <!-- 2. Featured Editorial Article -->
+    <section style="padding-top: 0; padding-bottom: 48px;">
+      <div class="in">
+        <article class="ins-featured" data-reveal>
+          <div class="ins-featured-img fr">
+            <img src="assets/images/gallery-05-journey-map.jpg" alt="Mapping a connected customer journey on paper">
+          </div>
+          <div class="ins-featured-body">
+            <span class="ins-cat">Featured · Revenue Operations</span>
+            <h2>Why Growth Fails When Marketing and Sales Run on Separate Tracks</h2>
+            <p>Generating enquiries is only half the work. Without speed-to-lead, CRM visibility and structured follow-ups, promising opportunities quietly disappear between channels.</p>
+            <button class="btn" type="button"
+              data-article="art-1"
+              data-cat="Revenue Operations"
+              data-title="Why Growth Fails When Marketing and Sales Run on Separate Tracks"
+              data-service-href="revenue-operations.html"
+              data-service-label="Explore Revenue Operations →">
+              Read Full Essay <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Filterable Editorial Grid -->
+    <section class="sec-pa" style="padding-block: clamp(56px, 7vw, 96px);">
+      <div class="in">
+        <div class="ey">Browse by Pillar</div>
+        <div class="work-filter-row" role="group" aria-label="Filter insights by category" style="margin-top: 0;">
+          <button class="filter-pill" type="button" data-ins-filter="all" aria-pressed="true">All Insights</button>
+          <button class="filter-pill" type="button" data-ins-filter="revops" aria-pressed="false">Revenue Operations</button>
+          <button class="filter-pill" type="button" data-ins-filter="web" aria-pressed="false">Web &amp; UX</button>
+          <button class="filter-pill" type="button" data-ins-filter="growth" aria-pressed="false">Growth</button>
+          <button class="filter-pill" type="button" data-ins-filter="creative" aria-pressed="false">Creative</button>
+          <button class="filter-pill" type="button" data-ins-filter="tech" aria-pressed="false">Technology</button>
+        </div>
+
+        <div class="ins-grid" data-reveal>
+          <article class="ins-card" data-cat="revops">
+            <div class="fr"><img src="assets/images/service-01-revops.jpg" alt="Laptop workspace for revenue follow-up discipline" loading="lazy"></div>
+            <div class="ins-card-body">
+              <span class="ins-cat">Revenue Operations</span>
+              <h3>The 3 / 7 / 14-Day Follow-Up Cadence for B2B Enquiries</h3>
+              <p>Why structured follow-up reminders outperform ad-hoc manual checking when quotes and RFQs enter a busy sales pipeline.</p>
+              <button class="ins-read-btn" type="button" data-article="art-2" data-cat="Revenue Operations" data-title="The 3 / 7 / 14-Day Follow-Up Cadence for B2B Enquiries" data-service-href="revenue-operations.html" data-service-label="Explore Revenue Operations →">Read Article →</button>
+            </div>
+          </article>
+
+          <article class="ins-card" data-cat="web">
+            <div class="fr"><img src="assets/images/service-02-webdev.jpg" alt="Website interface on a desktop monitor" loading="lazy"></div>
+            <div class="ins-card-body">
+              <span class="ins-cat">Web &amp; UX</span>
+              <h3>Your Website Is an Operational Tool, Not Just a Brochure</h3>
+              <p>How mobile-first clarity, structured enquiry forms and CRM webhooks turn passive website visits into actionable sales conversations.</p>
+              <button class="ins-read-btn" type="button" data-article="art-3" data-cat="Web &amp; UX" data-title="Your Website Is an Operational Tool, Not Just a Brochure" data-service-href="web-development.html" data-service-label="Explore Web Development →">Read Article →</button>
+            </div>
+          </article>
+
+          <article class="ins-card" data-cat="growth">
+            <div class="fr"><img src="assets/images/service-03-growth.jpg" alt="Growth strategy notes and chart" loading="lazy"></div>
+            <div class="ins-card-body">
+              <span class="ins-cat">Growth</span>
+              <h3>Regional Targeting vs. Broad Reach in Performance Campaigns</h3>
+              <p>Aligning Meta and Google acquisition with real local buying behaviour so campaign spend attracts relevant enquiries.</p>
+              <button class="ins-read-btn" type="button" data-article="art-4" data-cat="Growth" data-title="Regional Targeting vs. Broad Reach in Performance Campaigns" data-service-href="growth.html" data-service-label="Explore Growth →">Read Article →</button>
+            </div>
+          </article>
+
+          <article class="ins-card" data-cat="creative">
+            <div class="fr"><img src="assets/images/service-04-creative.jpg" alt="Studio lighting in creative production" loading="lazy"></div>
+            <div class="ins-card-body">
+              <span class="ins-cat">Creative</span>
+              <h3>Creativity With a Commercial Purpose</h3>
+              <p>How clear brand positioning, structured storyboards and consistent visual identity make a business memorable across every channel.</p>
+              <button class="ins-read-btn" type="button" data-article="art-5" data-cat="Creative" data-title="Creativity With a Commercial Purpose" data-service-href="creative.html" data-service-label="Explore Creative →">Read Article →</button>
+            </div>
+          </article>
+
+          <article class="ins-card" data-cat="tech">
+            <div class="fr"><img src="assets/images/service-05-technology.jpg" alt="Layered structural pattern symbolizing integrated systems" loading="lazy"></div>
+            <div class="ins-card-body">
+              <span class="ins-cat">Technology</span>
+              <h3>Connecting WhatsApp Routing and CRM Workflows Cleanly</h3>
+              <p>Practical ways to improve speed-to-lead by pairing instant mobile notifications with clean CRM ownership rules.</p>
+              <button class="ins-read-btn" type="button" data-article="art-6" data-cat="Technology" data-title="Connecting WhatsApp Routing and CRM Workflows Cleanly" data-service-href="technology.html" data-service-label="Explore Technology →">Read Article →</button>
+            </div>
+          </article>
+
+          <article class="ins-card" data-cat="revops">
+            <div class="fr"><img src="assets/images/gallery-04-chess-pieces.jpg" alt="Chess pieces representing strategic clarity" loading="lazy"></div>
+            <div class="ins-card-body">
+              <span class="ins-cat">Revenue Operations</span>
+              <h3>What a 20-Minute Revenue Leak Audit Actually Examines</h3>
+              <p>A walkthrough of the four stages — Acquire, Respond, Convert and Retain — where businesses most often lose momentum.</p>
+              <button class="ins-read-btn" type="button" data-article="art-1" data-cat="Revenue Operations" data-title="What a 20-Minute Revenue Leak Audit Actually Examines" data-service-href="revenue-operations.html" data-service-label="Explore Revenue Operations →">Read Article →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full Editorial Article Templates -->
+  <template id="art-1">
+    <p>Many growing businesses invest seriously in advertising, websites and sales teams — yet still experience unpredictable pipelines. The root cause is rarely a lack of effort. It is disconnection between stages.</p>
+    <h4>Where Opportunities Quietly Leak</h4>
+    <p>When a prospect clicks an ad, submits an enquiry form and waits hours or days for a response, intent cools rapidly. If that enquiry sits in a spreadsheet or a single inbox without assignment or follow-up rules, leadership has no reliable view of what happened next.</p>
+    <h4>The Revenue Operating System Perspective</h4>
+    <p>Connecting Acquire, Respond, Convert and Retain turns isolated activities into one repeatable operating rhythm — where every enquiry is captured cleanly, routed immediately and followed through with discipline.</p>
+  </template>
+
+  <template id="art-2">
+    <p>In B2B industrial and high-ticket service businesses, buyers rarely close on the very first call. Quotations are reviewed internally, compared and scheduled around project timelines.</p>
+    <h4>Why 3, 7 and 14 Days Matter</h4>
+    <p>A structured 3-day check-in confirms receipt and clarifies questions. A 7-day follow-up surfaces decision blockers while the project is still active. A 14-day touchpoint keeps the relationship warm without feeling intrusive.</p>
+    <p>Building this cadence directly into CRM tasks ensures consistent follow-through even during peak operational weeks.</p>
+  </template>
+
+  <template id="art-3">
+    <p>A website is often the first structured impression a buyer forms of your business. Visual craft matters — but clarity and operational connection matter just as much.</p>
+    <h4>From Interest to Action</h4>
+    <p>Clear navigation, mobile-first reading comfort and focused enquiry forms reduce friction. Wiring those forms directly to your CRM via webhooks ensures every serious visitor reaches the right person immediately.</p>
+  </template>
+
+  <template id="art-4">
+    <p>Broad ad reach can produce impressive impression counts while generating enquiries that do not match your service area, order size or buyer profile.</p>
+    <h4>Aligning Targeting With Commercial Reality</h4>
+    <p>Regional targeting, clear offer framing and landing pages built for the exact audience you serve keep acquisition anchored to actual business objectives rather than vanity activity.</p>
+  </template>
+
+  <template id="art-5">
+    <p>Good creative work does more than decorate a feed. It clarifies what a business stands for and gives customers a clear reason to remember it.</p>
+    <h4>Connecting Creative to Growth</h4>
+    <p>When brand positioning, scripts, storyboards, hero visuals and digital interfaces share one cohesive language, every campaign strengthens long-term recognition as well as immediate enquiry quality.</p>
+  </template>
+
+  <template id="art-6">
+    <p>Speed-to-lead depends on meeting sales teams where they already work. In many Indian B2B and service businesses, WhatsApp is the fastest everyday communication channel.</p>
+    <h4>Structure Without Friction</h4>
+    <p>Pairing website lead capture with instant CRM logging and WhatsApp assignment alerts gives teams immediate visibility while preserving full deal history inside the CRM.</p>
+  </template>
+
+  <!-- Accessible Editorial Article Reader Modal -->
+  <div class="reader-backdrop" id="articleReader" role="dialog" aria-modal="true" aria-labelledby="readerTitle" aria-hidden="true">
+    <div class="reader-dialog">
+      <div class="reader-head">
+        <span class="ins-cat" id="readerCat" style="margin:0;">Insight</span>
+        <button class="menu-close" id="readerClose" type="button" aria-label="Close article reader">Close <svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="reader-body">
+        <h2 id="readerTitle">Article Title</h2>
+        <div id="readerBody"></div>
+      </div>
+      <div class="reader-foot">
+        <span style="font-size:13px; color:var(--mut);">Mardis Business Solutions · Editorial Insights</span>
+        <a class="tlink" id="readerLink" href="services.html">Explore Related Service →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="footer-in">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <b>MARDIS</b>
+          <p>You Know The Business. We Know The Chemistry.</p>
+          <div class="footer-meta">Coimbatore, Tamil Nadu, India · Founder: Yuvaraj Sethupathi.</div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html" data-nav-page="home">Home</a></li>
+            <li><a href="about.html" data-nav-page="about">About Us</a></li>
+            <li><a href="case-studies.html" data-nav-page="case-studies">Case Studies</a></li>
+            <li><a href="careers.html" data-nav-page="careers">Careers</a></li>
+            <li><a href="contact.html" data-nav-page="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html" data-nav-page="services">Services Overview</a></li>
+            <li><a href="revenue-operations.html" data-nav-page="revenue-operations">Revenue Operations</a></li>
+            <li><a href="web-development.html" data-nav-page="web-development">Web Development</a></li>
+            <li><a href="growth.html" data-nav-page="growth">Growth</a></li>
+            <li><a href="creative.html" data-nav-page="creative">Creative</a></li>
+            <li><a href="technology.html" data-nav-page="technology">Technology</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="insights.html" data-nav-page="insights">Blog / Insights</a></li>
+            <li><a href="faq.html" data-nav-page="faq">FAQ</a></li>
+            <li><a href="privacy-policy.html" data-nav-page="privacy-policy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Mardis Business Solutions · Coimbatore, Tamil Nadu, India</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages-motion.js"></script>
+</body>
+</html>

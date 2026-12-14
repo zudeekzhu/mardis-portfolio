@@ -1,0 +1,290 @@
+/* ==========================================================================
+   Mardis Business Solutions — Locked Design Tokens
+   Source authority: Mardis Business Solutions Portfolio.html
+   Fonts: Newsreader (display/editorial) & Hanken Grotesk (UI/body) ONLY
+   ========================================================================== */
+
+:root {
+  /* Locked Core Palette */
+  --bg: #f5ece1;
+  --pa: #fbf6ef;
+  --ink: #2a1c14;
+  --mut: #6f5d50;
+  --acc: #c8602a;
+  --acc-text: #c8602a;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(200, 96, 42, 0.12);
+  --sand: #ead9c4;
+  --line: rgba(42, 28, 20, 0.14);
+  --line-strong: rgba(42, 28, 20, 0.28);
+
+  /* Dark Surface Tints (Footer, Dark Banners, Overlays) */
+  --dark-text: #d9c8b6;
+  --dark-eyebrow: #f3d9c2;
+  --dark-em: #f3b48a;
+  --scrim: rgba(42, 28, 20, 0.72);
+  --scrim-heavy: rgba(42, 28, 20, 0.92);
+
+  /* Feedback States (Derived within warm espresso/terracotta family) */
+  --state-error: #a6341b;
+  --state-error-bg: rgba(166, 52, 27, 0.08);
+  --state-info-bg: rgba(42, 28, 20, 0.05);
+
+  /* Typography — Locked Families */
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+
+  /* Responsive Type Scale */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 17px;
+  --text-lead: clamp(17px, 1.35vw, 19px);
+  --text-h4: clamp(20px, 1.8vw, 25px);
+  --text-h3: clamp(26px, 2.6vw, 38px);
+  --text-h2: clamp(34px, 5vw, 72px);
+  --text-display: clamp(44px, 6.8vw, 104px);
+
+  /* Layout & Spacing Scale */
+  --max-w: 1280px;
+  --gutter: clamp(18px, 4vw, 64px);
+  --sec-y: clamp(72px, 10vw, 140px);
+  --sec-y-sm: clamp(48px, 6vw, 88px);
+  --nav-h: 76px;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+
+  /* Radii */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  /* Restrained Warm Shadows */
+  --shadow-sm: 0 6px 18px rgba(42, 28, 20, 0.06);
+  --shadow-md: 0 14px 34px rgba(42, 28, 20, 0.09);
+  --shadow-lg: 0 24px 56px rgba(42, 28, 20, 0.16);
+
+  /* Motion Curves */
+  --ease-out: cubic-bezier(0.16, 0.84, 0.24, 1);
+  --dur-fast: 0.2s;
+  --dur-med: 0.35s;
+  --dur-slow: 0.55s;
+
+  color-scheme: light;
+}
+
+/* ==========================================================================
+   Page-Specific Accent Exception: Services Page ONLY (services.html)
+   Reference: Gemini_Generated_Image_aen4pdaen4pdaen4.png
+   Warm golden yellow #dba328 with dark espresso text on buttons for WCAG AA+
+   ========================================================================== */
+body.theme-services {
+  --bg: #f7f3ea;
+  --pa: #fbf8f1;
+  --acc: #dba328;
+  --acc-text: #b37e14;
+  --acc-ink: #2a1c14;
+  --acc-soft: rgba(219, 163, 40, 0.16);
+  --dark-em: #efc35a;
+  --footer-bg: #181914;
+}
+
+/* Page 04 — Revenue Operations (Ref: tbmzxl — Stone Ivory + Amber + Sage + Rose) */
+body.theme-revops {
+  --bg: #f4f0e5;
+  --pa: #f9faf4;
+  --ink: #1e2923;
+  --mut: #536159;
+  --acc: #dba328;
+  --acc-text: #a55246;
+  --acc-ink: #1e2923;
+  --acc-soft: rgba(219, 163, 40, 0.16);
+  --sand: #e7e1d2;
+  --line: rgba(30, 41, 35, 0.13);
+  --line-strong: rgba(30, 41, 35, 0.26);
+  --rev-sage: #4d6857;
+  --rev-sage-soft: #e4efe8;
+  --rev-rose: #c96f63;
+  --rev-rose-soft: #f9eae6;
+  --rev-amber-soft: #fbf2dc;
+  --footer-bg: #162b22;
+}
+
+/* Page 05 — Web Development (Ref: 75577f / ipi6om / um0s3c — Off-White + Royal Violet) */
+body.theme-webdev {
+  --bg: #f9f6f1;
+  --pa: #fcf8f5;
+  --ink: #1f142e;
+  --mut: #5d536b;
+  --acc: #6725eb;
+  --acc-text: #6725eb;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(103, 37, 235, 0.12);
+  --sand: #eee6ff;
+  --line: rgba(31, 20, 46, 0.13);
+  --line-strong: rgba(31, 20, 46, 0.25);
+  --web-lavender: #a072ff;
+  --dark-em: #c9b0ff;
+  --footer-bg: #1a0e26;
+}
+
+/* Page 06 — Growth (Ref: 480j6u / wi4t0v — Sand Ivory + Emerald Forest Green) */
+body.theme-growth {
+  --bg: #f6f2e7;
+  --pa: #f9faf4;
+  --ink: #142922;
+  --mut: #4c5f57;
+  --acc: #136346;
+  --acc-text: #136346;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(19, 99, 70, 0.12);
+  --sand: #e5f4ed;
+  --line: rgba(20, 41, 34, 0.13);
+  --line-strong: rgba(20, 41, 34, 0.26);
+  --growth-mint: #9cd6be;
+  --dark-em: #8fd9bc;
+  --footer-bg: #142922;
+}
+
+/* Page 07 — Creative (Ref: eflo3h / ygvrfy — Studio Cream + Navy + Coral + Ochre + Teal) */
+body.theme-creative {
+  --bg: #fbf7ee;
+  --pa: #ffffff;
+  --ink: #132941;
+  --mut: #4b5c6e;
+  --acc: #df6c3f;
+  --acc-text: #c2552b;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(223, 108, 63, 0.14);
+  --sand: #f1e8d8;
+  --line: rgba(19, 41, 65, 0.13);
+  --line-strong: rgba(19, 41, 65, 0.26);
+  --cr-ochre: #e6a515;
+  --cr-teal: #1f7a8c;
+  --cr-navy: #132941;
+  --cr-coral: #df6c3f;
+  --dark-em: #f3b48a;
+  --footer-bg: #132941;
+}
+
+/* Page 11 — FAQ (Ref: 928clg — Warm Alabaster + Deep Navy + Teal) */
+body.theme-faq {
+  --bg: #f5f3e7;
+  --pa: #faf9f4;
+  --ink: #132043;
+  --mut: #4c566a;
+  --acc: #132043;
+  --acc-text: #132043;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(22, 157, 150, 0.14);
+  --sand: #e6e3d3;
+  --line: rgba(19, 32, 67, 0.13);
+  --line-strong: rgba(19, 32, 67, 0.25);
+  --faq-teal: #169d96;
+  --dark-em: #6fd3cd;
+  --footer-bg: #141b2b;
+}
+
+/* Page 12 — Careers (Ref: s9cfo8 — Cool Light Surface + Cobalt Royal Blue) */
+body.theme-careers {
+  --bg: #f8f9fb;
+  --pa: #ffffff;
+  --ink: #12192b;
+  --mut: #4f5b72;
+  --acc: #2b5bd7;
+  --acc-text: #2b5bd7;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(43, 91, 215, 0.11);
+  --sand: #eaf0fb;
+  --line: rgba(18, 25, 43, 0.12);
+  --line-strong: rgba(18, 25, 43, 0.24);
+  --car-sky: #b2d1ff;
+  --dark-em: #9ec0ff;
+  --footer-bg: #12192b;
+}
+
+/* ==========================================================================
+   Proposed Visual Directions (Pages without dedicated reference screenshots)
+   Grounded in Mardis brand foundation & sampled tones from existing assets
+   ========================================================================== */
+
+/* Page 08 — Technology (Proposed: Warm Limestone + Architectural Slate + Petrol Teal) */
+body.theme-tech {
+  --bg: #f3f1eb;
+  --pa: #faf9f6;
+  --ink: #1c2329;
+  --mut: #505b66;
+  --acc: #1f6f78;
+  --acc-text: #1b6068;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(31, 111, 120, 0.12);
+  --sand: #e5e8e6;
+  --line: rgba(28, 35, 41, 0.13);
+  --line-strong: rgba(28, 35, 41, 0.26);
+  --tech-brass: #c48b28;
+  --dark-em: #7bc7cf;
+  --footer-bg: #141a20;
+}
+
+/* Page 09 — Case Studies (Proposed: Editorial Gallery Cream + Espresso + Terracotta) */
+body.theme-work {
+  --bg: #f5ece1;
+  --pa: #fbf6ef;
+  --ink: #2a1c14;
+  --mut: #6f5d50;
+  --acc: #c8602a;
+  --acc-text: #c8602a;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(200, 96, 42, 0.12);
+  --sand: #ead9c4;
+  --footer-bg: #2a1c14;
+}
+
+/* Page 10 — Blog / Insights (Proposed: Warm Editorial Parchment + Deep Terracotta) */
+body.theme-insights {
+  --bg: #f6efe5;
+  --pa: #fcf8f2;
+  --ink: #2a1c14;
+  --mut: #665649;
+  --acc: #b55020;
+  --acc-text: #b55020;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(181, 80, 32, 0.11);
+  --sand: #ece0cf;
+  --footer-bg: #241811;
+}
+
+/* Page 13 — Contact (Proposed: Mardis Warm Cream + Espresso + Terracotta) */
+body.theme-contact {
+  --bg: #f5ece1;
+  --pa: #fbf6ef;
+  --ink: #2a1c14;
+  --mut: #6f5d50;
+  --acc: #c8602a;
+  --acc-text: #c8602a;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(200, 96, 42, 0.12);
+  --sand: #ead9c4;
+  --footer-bg: #2a1c14;
+}
+
+/* Page 14 — Privacy Policy (Proposed: Calm Reading Alabaster + Muted Terracotta) */
+body.theme-privacy {
+  --bg: #f7f4ee;
+  --pa: #fdfbf7;
+  --ink: #231d19;
+  --mut: #5e544d;
+  --acc: #a85124;
+  --acc-text: #96461d;
+  --acc-ink: #ffffff;
+  --acc-soft: rgba(168, 81, 36, 0.1);
+  --sand: #ebe4d8;
+  --footer-bg: #231d19;
+}

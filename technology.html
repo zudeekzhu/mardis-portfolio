@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Technology | Mardis Business Solutions</title>
+  <meta name="description" content="Mardis Technology — integrated systems, CRM connections, webhooks, WhatsApp and email automation built to support scalable business growth.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/pages-batch3.css">
+</head>
+<body class="theme-tech" data-page="technology">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="prog" aria-hidden="true"></div>
+  <div id="cur" aria-hidden="true"></div>
+
+  <!-- Shared Header -->
+  <header class="site-header" id="nav">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand-mark" href="index.html">MARDIS</a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-nav-page="home">Home</a></li>
+        <li><a href="about.html" data-nav-page="about">About</a></li>
+        <li><a href="services.html" class="nav-services-top" data-nav-page="services">Services</a></li>
+        <li><a href="case-studies.html" data-nav-page="case-studies">Work</a></li>
+        <li><a href="insights.html" data-nav-page="insights">Insights</a></li>
+        <li><a href="contact.html" data-nav-page="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn nav-cta mag" href="contact.html">Let's Talk <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuDrawer" aria-label="Open full site menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="menu-toggle-label">Menu</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Shared 14-Page Hamburger Drawer -->
+  <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+  <aside class="menu-drawer" id="menuDrawer" role="dialog" aria-modal="true" aria-label="Site navigation" aria-hidden="true">
+    <div class="menu-head">
+      <span class="menu-head-label">Mardis · All 14 Pages</span>
+      <button class="menu-close" id="menuClose" type="button" aria-label="Close navigation menu">Close <svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="menu-body">
+      <div>
+        <div class="menu-group-title">Company &amp; Resources</div>
+        <ul class="menu-list">
+          <li><a class="menu-link" href="index.html" data-nav-page="home"><span class="menu-link-main"><span class="menu-num">01</span>Home</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="about.html" data-nav-page="about"><span class="menu-link-main"><span class="menu-num">02</span>About Us</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="case-studies.html" data-nav-page="case-studies"><span class="menu-link-main"><span class="menu-num">09</span>Case Studies</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="insights.html" data-nav-page="insights"><span class="menu-link-main"><span class="menu-num">10</span>Blog / Insights</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="faq.html" data-nav-page="faq"><span class="menu-link-main"><span class="menu-num">11</span>FAQ</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="careers.html" data-nav-page="careers"><span class="menu-link-main"><span class="menu-num">12</span>Careers</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="contact.html" data-nav-page="contact"><span class="menu-link-main"><span class="menu-num">13</span>Contact</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="privacy-policy.html" data-nav-page="privacy-policy"><span class="menu-link-main"><span class="menu-num">14</span>Privacy Policy</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="menu-group-title">Services Ecosystem</div>
+        <div class="menu-services-box">
+          <div class="menu-services-overview">
+            <a href="services.html" data-nav-page="services"><span class="menu-num">03</span> Services Overview</a>
+            <button class="menu-subtoggle" id="menuServicesToggle" type="button" aria-expanded="true" aria-controls="menuServicesList" aria-label="Toggle five service pillars"><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          </div>
+          <ul class="menu-sublist" id="menuServicesList">
+            <li><a class="menu-sublink" href="revenue-operations.html" data-nav-page="revenue-operations"><span><strong>04 · Revenue Operations</strong><small>Plan. Automate. Grow.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="web-development.html" data-nav-page="web-development"><span><strong>05 · Web Development</strong><small>Build. Scale. Perform.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="growth.html" data-nav-page="growth"><span><strong>06 · Growth</strong><small>Acquire. Convert. Retain.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="creative.html" data-nav-page="creative"><span><strong>07 · Creative</strong><small>Design. Inspire. Engage.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="technology.html" data-nav-page="technology"><span><strong>08 · Technology</strong><small>Integrate. Innovate. Optimize.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="menu-foot">
+      <span>Coimbatore, Tamil Nadu, India · You Know The Business. We Know The Chemistry.</span>
+      <a class="btn sm" href="contact.html">Start a Conversation <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- 1. Architectural Split Hero -->
+    <section class="sub-hero">
+      <div class="in tech-hero-grid">
+        <div>
+          <div class="ey" data-anim>Technology &amp; Automation</div>
+          <h1 data-anim>Build Smarter With <em>Connected Technology.</em></h1>
+          <p class="lead" data-anim>Integrate. Innovate. Optimize. We connect websites, CRMs, communication channels and workflow automation into a reliable technical foundation built around real business operations.</p>
+          <div class="sub-hero-actions" data-anim>
+            <a class="btn mag" href="contact.html">Discuss Your Stack <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            <a class="btn o" href="#architecture">Inspect Architecture <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+        <div class="tech-hero-frames" data-anim>
+          <div class="tech-hero-main fr" data-parallax>
+            <img src="assets/images/service-05-technology.jpg" alt="Layered structural geometry representing integrated systems">
+          </div>
+          <div class="tech-hero-side">
+            <div class="fr">
+              <img src="assets/images/gallery-06-glass-building.jpg" alt="Modern glass architecture symbolizing scalable infrastructure">
+            </div>
+            <div class="tech-hero-badge">Integrate.<br><em>Innovate.</em><br>Optimize.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive Connected Infrastructure Diagram -->
+    <section class="sec-pa" id="architecture" style="padding-block: clamp(64px, 8vw, 108px);">
+      <div class="in">
+        <div class="ey" data-reveal>Connected Infrastructure</div>
+        <h2 data-reveal>Five Layers Working as <em>One System.</em></h2>
+        <p class="lead" data-reveal>Select any layer below to inspect how Mardis wires front-end touchpoints to back-office revenue workflows.</p>
+
+        <div class="tech-arch-grid" role="group" aria-label="Interactive technology infrastructure layers" data-reveal>
+          <button class="tech-layer-btn" type="button" aria-pressed="true"
+            data-title="01 · Digital Touchpoints &amp; Lead Capture"
+            data-desc="Websites, landing pages, product catalogues and campaign forms designed to capture clean, structured enquiry data right at the point of customer intent."
+            data-tags="Web Forms|Catalogue Enquiries|Campaign UTM Capture">
+            <small>Layer 01</small>
+            <strong>Touchpoints</strong>
+            <span>Websites &amp; forms</span>
+          </button>
+          <button class="tech-layer-btn" type="button" aria-pressed="false"
+            data-title="02 · Webhooks &amp; API Integration Layer"
+            data-desc="Automated webhooks and API bridges move data reliably between web interfaces, ad platforms and business systems without manual spreadsheet exports."
+            data-tags="Webhooks|API Connections|Data Validation">
+            <small>Layer 02</small>
+            <strong>Integrations</strong>
+            <span>Webhooks &amp; APIs</span>
+          </button>
+          <button class="tech-layer-btn" type="button" aria-pressed="false"
+            data-title="03 · Central CRM &amp; Pipeline Core"
+            data-desc="Every contact, enquiry, quotation and deal stage lives inside one structured CRM so sales and leadership share a single source of truth."
+            data-tags="CRM Architecture|Deal Stages|Clean Records">
+            <small>Layer 03</small>
+            <strong>CRM Core</strong>
+            <span>Unified pipeline</span>
+          </button>
+          <button class="tech-layer-btn" type="button" aria-pressed="false"
+            data-title="04 · Workflow &amp; Communication Automation"
+            data-desc="Instant lead assignment, WhatsApp routing, email notifications and 3/7/14-day follow-up reminders run consistently in the background."
+            data-tags="WhatsApp Routing|Email Workflows|Follow-Up Cadence">
+            <small>Layer 04</small>
+            <strong>Automation</strong>
+            <span>Routing &amp; alerts</span>
+          </button>
+          <button class="tech-layer-btn" type="button" aria-pressed="false"
+            data-title="05 · Visibility &amp; Operational Reporting"
+            data-desc="Clear operational views show where enquiries come from, how fast teams respond and where opportunities progress or stall."
+            data-tags="Source Attribution|Response Tracking|Pipeline Clarity">
+            <small>Layer 05</small>
+            <strong>Visibility</strong>
+            <span>Reporting layer</span>
+          </button>
+        </div>
+
+        <div class="tech-arch-detail" aria-live="polite" data-reveal>
+          <div>
+            <h3 id="techDetailTitle">01 · Digital Touchpoints &amp; Lead Capture</h3>
+            <p id="techDetailDesc">Websites, landing pages, product catalogues and campaign forms designed to capture clean, structured enquiry data right at the point of customer intent.</p>
+          </div>
+          <div class="tech-arch-tags" id="techDetailTags">
+            <span class="tag">Web Forms</span>
+            <span class="tag">Catalogue Enquiries</span>
+            <span class="tag">Campaign UTM Capture</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Core Capabilities -->
+    <section style="padding-block: clamp(64px, 8vw, 108px);">
+      <div class="in">
+        <div class="ey" data-reveal>Technical Capabilities</div>
+        <h2 data-reveal>Practical Systems Built for <em>Everyday Teams.</em></h2>
+        <div class="tech-cap-4" data-reveal>
+          <article class="tech-cap-box">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            <h3>CRM &amp; Pipeline Integration</h3>
+            <p>Connecting enquiry forms, ad leads and direct sales inputs directly into structured CRM pipelines tailored to B2B and service workflows.</p>
+          </article>
+          <article class="tech-cap-box">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+            <h3>Webhook &amp; Tool Connectivity</h3>
+            <p>Eliminating manual data re-entry by bridging websites, messaging tools, email and internal trackers cleanly.</p>
+          </article>
+          <article class="tech-cap-box">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3"/></svg>
+            <h3>Workflow &amp; Routing Automation</h3>
+            <p>Automated lead assignment, WhatsApp routing and scheduled follow-up reminders that help teams respond consistently at speed.</p>
+          </article>
+          <article class="tech-cap-box">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+            <h3>Scalable Web Foundations</h3>
+            <p>Clean, maintainable, mobile-first web architecture built for fast load times, accessibility and long-term operational reliability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Closing CTA -->
+    <section class="sec-pa" style="padding-block: clamp(64px, 8vw, 100px);">
+      <div class="in svc-cta-grid" data-reveal>
+        <div class="fr" data-reveal-img style="aspect-ratio: 16/10; border-radius: var(--r-md); box-shadow: var(--shadow-md);">
+          <img src="assets/images/gallery-03-spiral-staircase.jpg" alt="Architectural spiral staircase representing structured flow" loading="lazy">
+        </div>
+        <div class="svc-cta-copy">
+          <div class="ey">Technology That Fits</div>
+          <h2>Connect Your Tools Around <em>How You Work.</em></h2>
+          <p>Let's review your current workflows and identify where clean integration and automation can remove everyday operational friction.</p>
+          <a class="btn mag" href="contact.html">Start a Technology Conversation <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="footer-in">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <b>MARDIS</b>
+          <p>You Know The Business. We Know The Chemistry.</p>
+          <div class="footer-meta">Coimbatore, Tamil Nadu, India · Founder: Yuvaraj Sethupathi.</div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html" data-nav-page="home">Home</a></li>
+            <li><a href="about.html" data-nav-page="about">About Us</a></li>
+            <li><a href="case-studies.html" data-nav-page="case-studies">Case Studies</a></li>
+            <li><a href="careers.html" data-nav-page="careers">Careers</a></li>
+            <li><a href="contact.html" data-nav-page="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html" data-nav-page="services">Services Overview</a></li>
+            <li><a href="revenue-operations.html" data-nav-page="revenue-operations">Revenue Operations</a></li>
+            <li><a href="web-development.html" data-nav-page="web-development">Web Development</a></li>
+            <li><a href="growth.html" data-nav-page="growth">Growth</a></li>
+            <li><a href="creative.html" data-nav-page="creative">Creative</a></li>
+            <li><a href="technology.html" data-nav-page="technology">Technology</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="insights.html" data-nav-page="insights">Blog / Insights</a></li>
+            <li><a href="faq.html" data-nav-page="faq">FAQ</a></li>
+            <li><a href="privacy-policy.html" data-nav-page="privacy-policy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Mardis Business Solutions · Coimbatore, Tamil Nadu, India</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages-motion.js"></script>
+</body>
+</html>

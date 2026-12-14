@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Web Development | Mardis Business Solutions</title>
+  <meta name="description" content="Mardis Web Development — mobile-first websites, B2B and D2C digital experiences, and conversion journeys connected directly to your revenue system.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/pages-batch2.css">
+</head>
+<body class="theme-webdev" data-page="web-development">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="prog" aria-hidden="true"></div>
+  <div id="cur" aria-hidden="true"></div>
+
+  <!-- Shared Header -->
+  <header class="site-header" id="nav">
+    <nav class="nav-inner" aria-label="Primary navigation">
+      <a class="brand-mark" href="index.html">MARDIS</a>
+      <ul class="nav-links">
+        <li><a href="index.html" data-nav-page="home">Home</a></li>
+        <li><a href="about.html" data-nav-page="about">About</a></li>
+        <li><a href="services.html" class="nav-services-top" data-nav-page="services">Services</a></li>
+        <li><a href="case-studies.html" data-nav-page="case-studies">Work</a></li>
+        <li><a href="insights.html" data-nav-page="insights">Insights</a></li>
+        <li><a href="contact.html" data-nav-page="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a class="btn nav-cta mag" href="contact.html">Let's Talk <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuDrawer" aria-label="Open full site menu">
+          <span class="menu-toggle-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="menu-toggle-label">Menu</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Shared 14-Page Hamburger Drawer -->
+  <div class="menu-backdrop" id="menuBackdrop" aria-hidden="true"></div>
+  <aside class="menu-drawer" id="menuDrawer" role="dialog" aria-modal="true" aria-label="Site navigation" aria-hidden="true">
+    <div class="menu-head">
+      <span class="menu-head-label">Mardis · All 14 Pages</span>
+      <button class="menu-close" id="menuClose" type="button" aria-label="Close navigation menu">Close <svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    </div>
+    <div class="menu-body">
+      <div>
+        <div class="menu-group-title">Company &amp; Resources</div>
+        <ul class="menu-list">
+          <li><a class="menu-link" href="index.html" data-nav-page="home"><span class="menu-link-main"><span class="menu-num">01</span>Home</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="about.html" data-nav-page="about"><span class="menu-link-main"><span class="menu-num">02</span>About Us</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="case-studies.html" data-nav-page="case-studies"><span class="menu-link-main"><span class="menu-num">09</span>Case Studies</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="insights.html" data-nav-page="insights"><span class="menu-link-main"><span class="menu-num">10</span>Blog / Insights</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="faq.html" data-nav-page="faq"><span class="menu-link-main"><span class="menu-num">11</span>FAQ</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="careers.html" data-nav-page="careers"><span class="menu-link-main"><span class="menu-num">12</span>Careers</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="contact.html" data-nav-page="contact"><span class="menu-link-main"><span class="menu-num">13</span>Contact</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          <li><a class="menu-link" href="privacy-policy.html" data-nav-page="privacy-policy"><span class="menu-link-main"><span class="menu-num">14</span>Privacy Policy</span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="menu-group-title">Services Ecosystem</div>
+        <div class="menu-services-box">
+          <div class="menu-services-overview">
+            <a href="services.html" data-nav-page="services"><span class="menu-num">03</span> Services Overview</a>
+            <button class="menu-subtoggle" id="menuServicesToggle" type="button" aria-expanded="true" aria-controls="menuServicesList" aria-label="Toggle five service pillars"><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          </div>
+          <ul class="menu-sublist" id="menuServicesList">
+            <li><a class="menu-sublink" href="revenue-operations.html" data-nav-page="revenue-operations"><span><strong>04 · Revenue Operations</strong><small>Plan. Automate. Grow.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="web-development.html" data-nav-page="web-development"><span><strong>05 · Web Development</strong><small>Build. Scale. Perform.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="growth.html" data-nav-page="growth"><span><strong>06 · Growth</strong><small>Acquire. Convert. Retain.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="creative.html" data-nav-page="creative"><span><strong>07 · Creative</strong><small>Design. Inspire. Engage.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+            <li><a class="menu-sublink" href="technology.html" data-nav-page="technology"><span><strong>08 · Technology</strong><small>Integrate. Innovate. Optimize.</small></span><svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="menu-foot">
+      <span>Coimbatore, Tamil Nadu, India · You Know The Business. We Know The Chemistry.</span>
+      <a class="btn sm" href="contact.html">Start a Conversation <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- 1. Split Hero with Violet Curved Backdrop -->
+    <section class="sub-hero">
+      <div class="in sub-hero-grid">
+        <div>
+          <div class="ey" data-anim>Web Development</div>
+          <h1 data-anim>Your Website Should Do More Than Look Good. <em>It Should Move Business Forward.</em></h1>
+          <p class="lead" data-anim>We create digital experiences that help businesses communicate clearly, engage customers and turn attention into meaningful enquiries. From mobile-first websites to connected B2B and D2C customer journeys, we bring design, functionality and business thinking together.</p>
+          <div class="sub-hero-actions" data-anim>
+            <a class="btn mag" href="contact.html">Discuss Your Website <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            <a class="btn o" href="#selected-work">Explore Our Work <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+          </div>
+        </div>
+
+        <div class="web-hero-stage" data-anim>
+          <div class="web-hero-arc" aria-hidden="true"></div>
+          <div class="web-hero-device">
+            <img src="assets/images/service-02-webdev.jpg" alt="Responsive website experience displayed on a monitor">
+          </div>
+          <div class="web-hero-words" aria-hidden="true">Design.<br>Functionality.<br>Velocity.<br>Conversion.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. The Business Challenge -->
+    <section class="sec-pa" style="padding-block: clamp(56px, 7vw, 92px);">
+      <div class="in challenge-grid" data-reveal>
+        <div>
+          <div class="ey">The Business Challenge</div>
+          <h2 style="font-size: clamp(30px, 3.6vw, 46px);">A Website Is Often the First Step in Your <em>Customer's Decision.</em></h2>
+          <p class="lead" style="margin-top: 14px; font-size: 16px;">But a visually attractive website alone cannot do everything.</p>
+        </div>
+        <div>
+          <ul class="challenge-points">
+            <li>Visitors struggle to find the information they need.</li>
+            <li>Mobile experiences create unnecessary friction.</li>
+            <li>Enquiry forms fail to capture useful context.</li>
+            <li>Customer journeys feel disconnected across pages.</li>
+            <li>Website leads are not connected to sales processes.</li>
+          </ul>
+          <p class="challenge-note">A website should guide visitors from interest to action, while supporting the business operations behind it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Selected Digital Experiences (Full 4:1 Natural Showcase Ratio — Zero Clipping) -->
+    <section id="selected-work" style="padding-block: clamp(64px, 8vw, 108px);">
+      <div class="in">
+        <div class="ey">Selected Web &amp; Digital Experiences</div>
+        <h2>Selected <em>Digital Experiences.</em></h2>
+        <p class="lead">One project after another — complete web, product and brand experiences built for commercial clarity.</p>
+
+        <div class="showcase-stack">
+          <article class="showcase-row" data-reveal>
+            <div class="showcase-meta">
+              <div>
+                <small>Portfolio — Tiles · Ceramics · Architecture</small>
+                <h3>KANI CERAMICS</h3>
+                <p>A tile and ceramics company with a product-focused digital portfolio and structured enquiry experience.</p>
+              </div>
+              <span class="tag">Completed website project</span>
+            </div>
+            <div class="showcase-strip">
+              <img src="assets/images/work-kani-ceramics.jpg" alt="Kani Ceramics desktop, mobile and brand identity showcase" loading="lazy">
+            </div>
+          </article>
+
+          <article class="showcase-row" data-reveal>
+            <div class="showcase-meta">
+              <div>
+                <small>Portfolio — Food · Spice Customisation · E-commerce</small>
+                <h3>BLENDSY</h3>
+                <p>A customised spice-blending platform focused on personalised spice combinations and a distinctive digital shopping experience.</p>
+              </div>
+              <span class="tag">In progress</span>
+            </div>
+            <div class="showcase-strip">
+              <img src="assets/images/work-blendsy.jpg" alt="Blendsy custom spice builder desktop, mobile and brand showcase" loading="lazy">
+            </div>
+          </article>
+
+          <article class="showcase-row" data-reveal>
+            <div class="showcase-meta">
+              <div>
+                <small>Portfolio — Sports · Running Community · Digital Experience</small>
+                <h3>HIVE CITY</h3>
+                <p>A sports and social wellness platform centred around running, community participation and shared experiences.</p>
+              </div>
+              <span class="tag">Completed website project</span>
+            </div>
+            <div class="showcase-strip">
+              <img src="assets/images/work-hive-city.jpg" alt="Hive City running community web and mobile experience showcase" loading="lazy">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. The Conversion Journey -->
+    <section class="sec-pa" style="padding-block: clamp(60px, 7vw, 96px);">
+      <div class="in" data-reveal>
+        <div class="ey">The Conversion Journey</div>
+        <h2>From Attention to <em>Action.</em></h2>
+        <div class="step-flow-4">
+          <div class="step-card">
+            <span class="step-k">01 · Attention</span>
+            <h3>Discovery</h3>
+            <p>Creative campaigns, search visibility and clear first impressions.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-k">02 · Interest</span>
+            <h3>Website Experience</h3>
+            <p>Mobile-first UX, clear product storytelling and zero friction.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-k">03 · Intent</span>
+            <h3>Enquiry &amp; Capture</h3>
+            <p>Purpose-built forms, product selection and structured lead capture.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-k">04 · Revenue</span>
+            <h3>CRM &amp; Follow-Up</h3>
+            <p>Direct webhook and CRM connection feeding your sales process.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Closing CTA -->
+    <section style="padding-block: clamp(64px, 8vw, 108px);">
+      <div class="in svc-cta-grid" data-reveal>
+        <div class="fr" style="aspect-ratio: 16/10; border-radius: var(--r-md); box-shadow: var(--shadow-md);">
+          <img src="assets/images/service-02-webdev.jpg" alt="Modern website interface on workstation" loading="lazy">
+        </div>
+        <div class="svc-cta-copy">
+          <div class="ey">Let's Build What's Next</div>
+          <h2>Let's Build a Better Digital Experience for <em>Your Business.</em></h2>
+          <p>Your next website should be more than another online presence. It should be a useful, connected part of how your business operates.</p>
+          <a class="btn mag" href="contact.html">Start a Website Conversation <svg class="ic ic-sm ic-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="footer-in">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <b>MARDIS</b>
+          <p>You Know The Business. We Know The Chemistry.</p>
+          <div class="footer-meta">Coimbatore, Tamil Nadu, India · Founder: Yuvaraj Sethupathi.</div>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="index.html" data-nav-page="home">Home</a></li>
+            <li><a href="about.html" data-nav-page="about">About Us</a></li>
+            <li><a href="case-studies.html" data-nav-page="case-studies">Case Studies</a></li>
+            <li><a href="careers.html" data-nav-page="careers">Careers</a></li>
+            <li><a href="contact.html" data-nav-page="contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html" data-nav-page="services">Services Overview</a></li>
+            <li><a href="revenue-operations.html" data-nav-page="revenue-operations">Revenue Operations</a></li>
+            <li><a href="web-development.html" data-nav-page="web-development">Web Development</a></li>
+            <li><a href="growth.html" data-nav-page="growth">Growth</a></li>
+            <li><a href="creative.html" data-nav-page="creative">Creative</a></li>
+            <li><a href="technology.html" data-nav-page="technology">Technology</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="insights.html" data-nav-page="insights">Blog / Insights</a></li>
+            <li><a href="faq.html" data-nav-page="faq">FAQ</a></li>
+            <li><a href="privacy-policy.html" data-nav-page="privacy-policy">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Mardis Business Solutions · Coimbatore, Tamil Nadu, India</span>
+        <a href="privacy-policy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/pages-motion.js"></script>
+</body>
+</html>
