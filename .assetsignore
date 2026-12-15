@@ -1,0 +1,8 @@
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+*.md
+backup
+Mardis Business Solutions Portfolio.html
+foundation-preview.html

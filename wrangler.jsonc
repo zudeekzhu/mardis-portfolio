@@ -1,0 +1,8 @@
+{
+  "name": "mardis-portfolio",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "assets": {
+    "directory": "."
+  }
+}
